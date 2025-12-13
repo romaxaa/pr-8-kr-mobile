@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">PR8</string>
+    <!--
+    This string is used for square devices and overridden by hello_world in
+    values-round/strings.xml for round devices.
+    -->
+    <string name="hello_world">From the Square world,\nHello, %1$s!</string>
+    <string name="Op">Описание:</string>
+    <string name="ingre">Говядина на косточке (или другое мясо) - 500г \nВода - 2.5-3 л \nКапуста белокочанная - 400г \nКартофель - 3-4 шт. \nСвекла столовая - 1-2 шт. (средние) \nМорковь - 1 шт. \nЛук репчатый - 1 шт. \nТоматная паста - 2 ст. л. \nУксус 9% (или лимонный сок) - 1 ч. л. \nМасло растительное - 2 ст. л. \nСоль, перец, лавровый лист - по вкусу \nЧеснок - 1-2 зубчика (опционально) \nСметана и зелень - для подачи</string>
+    <string name="back">Назад</string>
+</resources>
